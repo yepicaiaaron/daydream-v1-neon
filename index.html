@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daydream WebRTC - Neon Edition</title>
+    <style>
+        :root { --neon-text-color: #f40; --neon-border-color: #08f; }
+        body { margin: 0; padding: 0; background-color: #010a01; font-family: 'Helvetica Neue', sans-serif; overflow-x: hidden; color: #fff; }
+        .parallax-wrapper { height: 100vh; overflow-y: auto; overflow-x: hidden; perspective: 10px; }
+        .header { position: relative; display: flex; justify-content: center; align-items: center; height: 100%; transform-style: preserve-3d; z-index: -1; }
+        .background { position: absolute; height: 100%; width: 100%; object-fit: cover; z-index: -1; transform: translateZ(-10px) scale(2); background: radial-gradient(circle, #20002c 0%, #cba153 100%); }
+        .title { font-size: 6rem; text-shadow: 0 0 10px var(--neon-text-color), 0 0 20px var(--neon-text-color), 0 0 40px var(--neon-text-color); transform: translateZ(-5px) scale(1.5); text-transform: uppercase; font-weight: 900; letter-spacing: 5px; animation: pulsate 1.5s infinite alternate; }
+        @keyframes pulsate { 100% { text-shadow: 0 0 4px #fff, 0 0 11px #fff, 0 0 19px #fff, 0 0 40px var(--neon-text-color), 0 0 80px var(--neon-text-color); } 0% { text-shadow: 0 0 2px #fff, 0 0 4px #fff, 0 0 6px #fff, 0 0 10px var(--neon-text-color), 0 0 45px var(--neon-text-color); } }
+        .content { position: relative; z-index: 1; padding: 100px 20px; background: #000; box-shadow: 0 -10px 30px rgba(0,255,255,0.2); border-top: 2px solid var(--neon-border-color); text-align: center; }
+        .glass-panel { background: rgba(0, 0, 0, 0.7); backdrop-filter: blur(10px); border: 1px solid var(--neon-border-color); padding: 50px; border-radius: 15px; max-width: 800px; margin: 0 auto; box-shadow: 0 0 20px rgba(0, 136, 255, 0.5); transition: transform 0.3s ease; }
+        .glass-panel:hover { transform: translateY(-10px); }
+        .btn { display: inline-block; padding: 15px 30px; margin-top: 30px; border: 2px solid var(--neon-text-color); color: var(--neon-text-color); text-decoration: none; font-size: 1.2rem; font-weight: bold; text-transform: uppercase; letter-spacing: 2px; transition: all 0.3s; background: transparent; cursor: pointer; }
+        .btn:hover { background: var(--neon-text-color); color: #000; box-shadow: 0 0 20px var(--neon-text-color); }
+    </style>
+</head>
+<body>
+    <div class="parallax-wrapper">
+        <header class="header">
+            <div class="background"></div>
+            <h1 class="title">Daydream</h1>
+        </header>
+        <section class="content">
+            <div class="glass-panel">
+                <h2 style="font-size: 2.5rem; margin-bottom: 20px; color: #08f; text-shadow: 0 0 10px #08f;">WebRTC Immersive Sync</h2>
+                <p style="font-size: 1.2rem; line-height: 1.6; color: #ccc;">Experience real-time, ultra-low latency spatial communication. This is the neon-drenched reality of tomorrow, built today.</p>
+                <a href="#" class="btn">Connect Now</a>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
